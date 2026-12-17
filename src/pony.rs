@@ -37,7 +37,7 @@ impl zed::Extension for PonyExtension {
 
         Ok(zed::Command {
             command: server_path,
-            args: vec!["--stdio".to_string()],
+            args: Vec::new(),
             env: worktree.shell_env(),
         })
     }
